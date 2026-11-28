@@ -1,7 +1,7 @@
 # llms.txt — 给 AI 的入口
 
-> version: 1 · updated: 2026-11-28
-> 全库约 1.9 万字符（约 1.2 万 tokens）。按顺序读，别一次全读。
+> version: 2 · updated: 2026-11-28
+> 全库约 3 万字符（约 1.9 万 tokens）。按顺序读，别一次全读。
 
 ## 先读（约 2500 字符，读完就能开工）
 
@@ -18,6 +18,8 @@
 | `working-style.md` | 要调整沟通方式、交付格式 | 约 1400 |
 | `writing-and-design.md` | 要写对外文字、做界面、做视频 | 约 1400 |
 | `profile.json` | 程序读，不要人读 | — |
+| `README.en.md` | 英文一页说明（给英文 AI 或国外招聘方） | 约 1600 |
+| `resume/Resume-Li-Xianjie-EN.md` | 英文简历 | 约 4800 |
 
 ## 事实边界
 

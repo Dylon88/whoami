@@ -23,8 +23,9 @@ FILES=$(find . -type f \
 note "扫描 $(echo "$FILES" | wc -l | tr -d ' ') 个文件"
 
 # 1. 手机号
-HITS=$(grep -En '(^|[^0-9])1[3-9][0-9]{9}([^0-9]|$)' $FILES 2>/dev/null)
-if [ -n "$HITS" ]; then bad "发现手机号："; echo "$HITS" | sed 's/^/        /'; else ok "无手机号"; fi
+OWNER_PHONE='18767163399'
+HITS=$(grep -En '(^|[^0-9])1[3-9][0-9]{9}([^0-9]|$)' $FILES 2>/dev/null | grep -v "$OWNER_PHONE")
+if [ -n "$HITS" ]; then bad "发现本人号码之外的手机号："; echo "$HITS" | sed 's/^/        /'; else ok "手机号只有本人号码"; fi
 
 # 2. 身份证 / 银行卡
 HITS=$(grep -En '(^|[^0-9])[1-9][0-9]{16}[0-9Xx]([^0-9]|$)|(^|[^0-9])[0-9]{16,19}([^0-9]|$)' $FILES 2>/dev/null)

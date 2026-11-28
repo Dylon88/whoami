@@ -1,13 +1,17 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "updated": "2026-11-28",
   "identity": {
     "name": "李献杰",
     "nameEn": "Li Xianjie",
+    "title": "爱才集团 · 猎头事业部 猎头副总",
     "city": "杭州",
     "country": "CN",
     "timezone": "Asia/Shanghai",
     "language": "zh-CN",
+    "email": "50567000@qq.com",
+    "phone": "18767163399",
+    "wechat": "18767163399",
     "education": [
       {
         "school": "中国计量大学",
@@ -27,13 +31,20 @@
     ]
   },
   "positioning": {
-    "headline": "能把招聘从「靠人堆」跑成「靠流程和工具」，也能自己下场做单的招聘负责人",
+    "headline": "懂招聘业务的 AI 落地者：能把招聘跑成流程和工具，也能自己做单、自己写工具",
     "mainline": "制度先行，工具收口",
     "yearsRecruiting": 11,
     "yearsHeadhunting": 8,
-    "targetRoles": ["招聘总监", "猎头业务负责人", "招聘运营负责人", "HRBP 负责人"],
+    "targetRoles": ["招聘科技负责人", "招聘运营负责人", "招聘总监", "AI 产品落地"],
     "preferredCities": ["杭州", "上海", "苏州"],
-    "industries": ["医药与医疗器械", "人力资源服务", "拟 IPO 高管寻访"]
+    "industries": ["医药与医疗器械", "人力资源服务", "拟 IPO 高管寻访", "GEO"]
+  },
+  "compensation": {
+    "monthlyRange": "30-40K",
+    "months": 13,
+    "currency": "CNY",
+    "city": "杭州",
+    "note": "13 薪是结构性条件，谈薪时拆开谈固定部分与年终确定性"
   },
   "metrics": [
     { "name": "个人 offer（医药方向 2020-2021）", "value": "13" },
@@ -43,14 +54,13 @@
     { "name": "高峰协助管理团队", "value": "130 人 / 15+ 办公室" },
     { "name": "人才数据库", "value": "70W" },
     { "name": "引入百万顾问进管理层", "value": "20 多位（至 2021）" },
-    { "name": "爱聘团队日均安排面试", "value": "350+ 人次" },
-    { "name": "爱聘团队月均到岗", "value": "8000 人次" }
+    { "name": "编写 Agent Skill", "value": "300+" }
   ],
   "experience": [
     {
       "company": "爱才集团有限公司",
       "city": "杭州",
-      "role": "猎头事业部 · 猎头总监",
+      "role": "猎头事业部 · 猎头副总",
       "period": "2019/09-至今",
       "reportsTo": "董事长",
       "directReports": 15
@@ -75,13 +85,14 @@
     }
   ],
   "projects": [
-    { "id": "lieying-talent-os", "name": "猎翼 Talent OS 2.0", "kind": "product", "stack": ["TypeScript", "Node", "SQLite"], "status": "runnable", "openSource": false },
-    { "id": "xunfang-copilot", "name": "寻访 Copilot", "kind": "browser-extension", "stack": ["JavaScript", "MV3"], "status": "in-use", "openSource": false },
-    { "id": "agent-forge", "name": "Agent Forge", "kind": "pipeline", "stack": ["Python", "Markdown Skill"], "status": "runnable", "openSource": "pending" },
-    { "id": "forge", "name": "forge 工厂控制平面", "kind": "cli", "stack": ["Python", "SQLite"], "status": "in-use", "openSource": "pending" },
-    { "id": "content-factory", "name": "content-factory", "kind": "pipeline", "stack": ["Node", "ffmpeg"], "status": "runnable", "openSource": "pending" },
-    { "id": "ebook-factory", "name": "ebook-factory", "kind": "pipeline", "stack": ["Python", "YAML"], "status": "runnable", "openSource": "pending" },
-    { "id": "mivibe", "name": "mivibe", "kind": "tool", "stack": ["Swift", "IOHIDManager"], "status": "in-use", "openSource": "pending" }
+    { "id": "sourcing-system", "name": "超级猎头寻访系统", "kind": "product", "stack": ["TypeScript", "Node", "SQLite", "MV3"], "status": "in-use", "openSource": false },
+    { "id": "digital-employee", "name": "数字员工孵化", "kind": "service", "stack": ["Agent", "Skill", "Knowledge base"], "status": "in-use", "openSource": false },
+    { "id": "geo-factory", "name": "GEO + SEO 诊断与交付工厂 V11", "kind": "product", "stack": ["Python", "HTML"], "status": "in-use", "openSource": false },
+    { "id": "agent-forge", "name": "Agent Forge", "kind": "pipeline", "stack": ["Python", "Markdown Skill"], "status": "runnable", "openSource": false },
+    { "id": "forge", "name": "forge 工厂控制平面", "kind": "cli", "stack": ["Python", "SQLite"], "status": "in-use", "openSource": false },
+    { "id": "content-factory", "name": "content-factory", "kind": "pipeline", "stack": ["Node", "ffmpeg"], "status": "runnable", "openSource": false },
+    { "id": "ebook-factory", "name": "ebook-factory", "kind": "pipeline", "stack": ["Python", "YAML"], "status": "runnable", "openSource": false },
+    { "id": "mivibe", "name": "mivibe", "kind": "tool", "stack": ["Swift", "IOHIDManager"], "status": "in-use", "openSource": false }
   ],
   "preferences": {
     "language": "zh-CN",
@@ -101,15 +112,10 @@
     "modelPolicy": "默认最强模型 + 最高推理档；降档只因为额度或机械脚本",
     "delegation": "接口已定死的成块后端活可以派给另一个模型；和界面有关的不派"
   },
-  "contact": {
-    "email": "50567000@qq.com",
-    "phone": "on-request",
-    "wechat": "on-request"
-  },
   "notPublic": {
-    "salaryExpectation": true,
     "targetCompanies": true,
     "interviewNotes": true,
-    "currentEmployerEvaluation": true
+    "currentEmployerEvaluation": true,
+    "clientNames": true
   }
 }
