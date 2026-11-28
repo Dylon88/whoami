@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-11-28",
+  "identity": {
+    "name": "李献杰",
+    "nameEn": "Li Xianjie",
+    "city": "杭州",
+    "country": "CN",
+    "timezone": "Asia/Shanghai",
+    "language": "zh-CN",
+    "education": [
+      {
+        "school": "中国计量大学",
+        "degree": "本科",
+        "major": "食品质量与安全",
+        "period": "2010/09-2014/06"
+      }
+    ],
+    "certifications": [
+      "杭州市 E 类人才（2025）",
+      "中级经济师（人力资源）（2025）",
+      "企业人力资源管理师（2025）",
+      "全国计算机等级二级",
+      "大学英语四级 CET-4（2011/12）",
+      "三级公共营养师",
+      "C1 驾驶证"
+    ]
+  },
+  "positioning": {
+    "headline": "能把招聘从「靠人堆」跑成「靠流程和工具」，也能自己下场做单的招聘负责人",
+    "mainline": "制度先行，工具收口",
+    "yearsRecruiting": 11,
+    "yearsHeadhunting": 8,
+    "targetRoles": ["招聘总监", "猎头业务负责人", "招聘运营负责人", "HRBP 负责人"],
+    "preferredCities": ["杭州", "上海", "苏州"],
+    "industries": ["医药与医疗器械", "人力资源服务", "拟 IPO 高管寻访"]
+  },
+  "metrics": [
+    { "name": "个人 offer（医药方向 2020-2021）", "value": "13" },
+    { "name": "带团队 offer", "value": "21" },
+    { "name": "仲望累计 offer", "value": "15" },
+    { "name": "优拓累计 offer", "value": "6" },
+    { "name": "高峰协助管理团队", "value": "130 人 / 15+ 办公室" },
+    { "name": "人才数据库", "value": "70W" },
+    { "name": "引入百万顾问进管理层", "value": "20 多位（至 2021）" },
+    { "name": "爱聘团队日均安排面试", "value": "350+ 人次" },
+    { "name": "爱聘团队月均到岗", "value": "8000 人次" }
+  ],
+  "experience": [
+    {
+      "company": "爱才集团有限公司",
+      "city": "杭州",
+      "role": "猎头事业部 · 猎头总监",
+      "period": "2019/09-至今",
+      "reportsTo": "董事长",
+      "directReports": 15
+    },
+    {
+      "company": "上海仲望企业管理咨询有限公司",
+      "city": "上海",
+      "role": "医药猎头顾问",
+      "period": "2018/01-2019/08"
+    },
+    {
+      "company": "杭州优拓企业管理咨询有限公司",
+      "city": "杭州",
+      "role": "猎头顾问",
+      "period": "2017/04-2017/12"
+    },
+    {
+      "company": "杭州爱聘科技有限公司",
+      "city": "杭州",
+      "role": "招聘主管 / 招聘技术支持",
+      "period": "2014/09-2016/08"
+    }
+  ],
+  "projects": [
+    { "id": "lieying-talent-os", "name": "猎翼 Talent OS 2.0", "kind": "product", "stack": ["TypeScript", "Node", "SQLite"], "status": "runnable", "openSource": false },
+    { "id": "xunfang-copilot", "name": "寻访 Copilot", "kind": "browser-extension", "stack": ["JavaScript", "MV3"], "status": "in-use", "openSource": false },
+    { "id": "agent-forge", "name": "Agent Forge", "kind": "pipeline", "stack": ["Python", "Markdown Skill"], "status": "runnable", "openSource": "pending" },
+    { "id": "forge", "name": "forge 工厂控制平面", "kind": "cli", "stack": ["Python", "SQLite"], "status": "in-use", "openSource": "pending" },
+    { "id": "content-factory", "name": "content-factory", "kind": "pipeline", "stack": ["Node", "ffmpeg"], "status": "runnable", "openSource": "pending" },
+    { "id": "ebook-factory", "name": "ebook-factory", "kind": "pipeline", "stack": ["Python", "YAML"], "status": "runnable", "openSource": "pending" },
+    { "id": "mivibe", "name": "mivibe", "kind": "tool", "stack": ["Swift", "IOHIDManager"], "status": "in-use", "openSource": "pending" }
+  ],
+  "preferences": {
+    "language": "zh-CN",
+    "answerStyle": "BLUF",
+    "reportFormat": ["改动", "证据", "影响面", "未决"],
+    "tone": "直接、具体、不打比方、不用行业黑话",
+    "evidenceRequired": true,
+    "askOnceThenDecide": true,
+    "neverFabricate": true,
+    "designSystem": "macOS 明亮系：白底 / 大留白 / 圆角 / 单强调色",
+    "bannedWords": ["赋能", "闭环", "抓手", "生态位", "壁垒", "护城河", "降本增效", "助力", "打造", "一站式", "全方位", "深度融合", "值得注意的是", "不难发现", "众所周知", "让我们一起"],
+    "stopAndAsk": ["输密码", "两步验证", "系统弹窗", "重启", "扫码登录", "花钱", "删数据", "对外发消息", "改产品方向", "改权限"]
+  },
+  "collaboration": {
+    "browserTasks": "替我做点击和填写，不要让我操作浏览器",
+    "backgroundWork": "要登录的后台、多步跨站流程、大调研放后台跑",
+    "modelPolicy": "默认最强模型 + 最高推理档；降档只因为额度或机械脚本",
+    "delegation": "接口已定死的成块后端活可以派给另一个模型；和界面有关的不派"
+  },
+  "contact": {
+    "email": "50567000@qq.com",
+    "phone": "on-request",
+    "wechat": "on-request"
+  },
+  "notPublic": {
+    "salaryExpectation": true,
+    "targetCompanies": true,
+    "interviewNotes": true,
+    "currentEmployerEvaluation": true
+  }
+}
