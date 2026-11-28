@@ -45,7 +45,7 @@ English: [README.en.md](README.en.md)
 | 怎么跟我协作（AI 必读） | `AGENTS.md`、`working-style.md` |
 | 我写东西、做界面的标准 | `writing-and-design.md` |
 | 机器读的结构化事实 | `profile.json` |
-| 简历 | `resume/李献杰-简历-2026-11.md`、`resume/Resume-Li-Xianjie-EN.md` |
+| 简历 | `resume/李献杰-简历-2026-11.pdf`（两页，可直接投）、同名 `.md` 是源文件；英文 `resume/Resume-Li-Xianjie-EN.pdf` |
 
 ## 联系方式
 

@@ -19,7 +19,8 @@
 | `writing-and-design.md` | 要写对外文字、做界面、做视频 | 约 1400 |
 | `profile.json` | 程序读，不要人读 | — |
 | `README.en.md` | 英文一页说明（给英文 AI 或国外招聘方） | 约 1600 |
-| `resume/Resume-Li-Xianjie-EN.md` | 英文简历 | 约 4800 |
+| `resume/李献杰-简历-2026-11.md` | 中文简历源文件（PDF 由 `tools/build-resume.sh` 生成） | 约 4300 |
+| `resume/Resume-Li-Xianjie-EN.md` | 英文简历 | 约 4300 |
 
 ## 事实边界
 
